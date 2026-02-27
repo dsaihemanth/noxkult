@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noxkult – Where underground culture meets elevated experiences. Berlin's premier collective for immersive nightlife.">
+    <title>Noxkult – Elevated Underground</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Noxkult home">NOXKULT</a>
+            <ul class="nav-links">
+                <li><a href="#story">Manifesto</a></li>
+                <li><a href="#drops">Drops</a></li>
+                <li><a href="#contact">Connect</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-visual" aria-hidden="true">
+                <!-- Animated geometric shapes created with CSS -->
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            <h1 class="hero-title">
+                <span class="line">Underground</span>
+                <span class="line">Culture.</span>
+                <span class="line">Elevated.</span>
+            </h1>
+            <p class="hero-subtitle">Berlin's collective for immersive nightlife experiences</p>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <span class="scroll-text">Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Pinned Story Section with Scrubbed Timeline -->
+    <section class="story-section" id="story">
+        <div class="story-container">
+            <!-- This panel pins while timeline progresses -->
+            <div class="story-panel">
+                <div class="story-content">
+                    <span class="story-label">Manifesto</span>
+                    
+                    <!-- Beat 1 -->
+                    <div class="story-beat" data-beat="1">
+                        <h2>We reject the mainstream.</h2>
+                        <p>In a world of polished facades and manufactured experiences, we dig deeper. We seek the raw, the authentic, the spaces where true connection happens.</p>
+                    </div>
+                    
+                    <!-- Beat 2 -->
+                    <div class="story-beat" data-beat="2">
+                        <h2>We curate the underground.</h2>
+                        <p>Every event is a carefully crafted journey. From hidden venues to handpicked artists, we transform spaces into sanctuaries of sound and collective energy.</p>
+                    </div>
+                    
+                    <!-- Beat 3 -->
+                    <div class="story-beat" data-beat="3">
+                        <h2>We build community.</h2>
+                        <p>This isn't spectacle—it's participation. We're a collective of seekers, creators, and night wanderers united by our refusal to settle for ordinary.</p>
+                    </div>
+
+                    <!-- Beat 4 -->
+                    <div class="story-beat" data-beat="4">
+                        <h2>Welcome to Noxkult.</h2>
+                        <p>Where the underground meets intention. Where chaos is choreographed. Where you belong.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product/Drop Grid Section -->
+    <section class="drops-section" id="drops">
+        <div class="drops-container">
+            <div class="section-header">
+                <h2>Latest Drops</h2>
+                <p>Exclusive events and limited releases</p>
+            </div>
+            
+            <div class="drops-grid">
+                <!-- Drop Card 1 -->
+                <article class="drop-card">
+                    <div class="card-visual">
+                        <div class="card-bg card-bg-1"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-date">14.03.2026</span>
+                        <h3>Concrete Dreams</h3>
+                        <p>Industrial techno meets brutalist architecture. An all-night journey through sound and space in a former factory complex.</p>
+                        <button class="card-cta" aria-label="Get tickets for Concrete Dreams">Reserve Spot</button>
+                    </div>
+                </article>
+
+                <!-- Drop Card 2 -->
+                <article class="drop-card">
+                    <div class="card-visual">
+                        <div class="card-bg card-bg-2"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-date">28.03.2026</span>
+                        <h3>Midnight Manifesto</h3>
+                        <p>Deep house and ambient soundscapes in an intimate loft setting. Limited to 80 seekers.</p>
+                        <button class="card-cta" aria-label="Get tickets for Midnight Manifesto">Reserve Spot</button>
+                    </div>
+                </article>
+
+                <!-- Drop Card 3 -->
+                <article class="drop-card">
+                    <div class="card-visual">
+                        <div class="card-bg card-bg-3"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-date">11.04.2026</span>
+                        <h3>Subterranean Sessions</h3>
+                        <p>Experimental electronic in Berlin's hidden underground. A sonic exploration of the spaces between beats.</p>
+                        <button class="card-cta" aria-label="Get tickets for Subterranean Sessions">Reserve Spot</button>
+                    </div>
+                </article>
+
+                <!-- Drop Card 4 -->
+                <article class="drop-card">
+                    <div class="card-visual">
+                        <div class="card-bg card-bg-4"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-date">25.04.2026</span>
+                        <h3>Cult Classics</h3>
+                        <p>A tribute to the sounds that shaped us. Vinyl-only sets spanning decades of underground music history.</p>
+                        <button class="card-cta" aria-label="Get tickets for Cult Classics">Reserve Spot</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="cta-container">
+            <h2>Join the Collective</h2>
+            <p>Get early access to drops, exclusive invites, and behind-the-scenes stories from the underground.</p>
+            <form class="cta-form" aria-label="Newsletter signup">
+                <input 
+                    type="email" 
+                    placeholder="your@email.com" 
+                    required 
+                    aria-label="Email address"
+                    class="email-input"
+                >
+                <button type="submit" class="submit-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="footer-logo">NOXKULT</span>
+                <p>Berlin, Germany</p>
+            </div>
+            <div class="footer-links">
+                <a href="#story">Manifesto</a>
+                <a href="#drops">Events</a>
+                <a href="mailto:hello@noxkult.de">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://instagram.com/noxkult" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+                <a href="https://soundcloud.com/noxkult" aria-label="SoundCloud" target="_blank" rel="noopener">SC</a>
+                <a href="https://ra.co/promoters/noxkult" aria-label="Resident Advisor" target="_blank" rel="noopener">RA</a>
+            </div>
+        </div>
+        <div class="footer-legal">
+            <p>&copy; 2026 Noxkult. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP and ScrollTrigger from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
